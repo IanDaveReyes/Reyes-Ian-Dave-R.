@@ -1,0 +1,159 @@
+    * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr ;
+            background-color: rgb(244, 245, 242);
+            padding: 10px;
+            margin: 5px;
+            text-align: center;
+        }
+        @media (min-width: 600px) {
+            
+        }
+
+        .banner {
+            grid-column-start: 1;
+            grid-column-end: 7; 
+           
+        }
+
+        .sidebar1{
+            grid-column-start: 1;
+            grid-column-end: 2; 
+        }
+
+        .rooms{
+             grid-column-start: 2;
+            grid-column-end: 3; 
+            
+        }
+
+        .rent{
+            grid-column-start: 3;
+            grid-column-end: 4;
+        }
+         .amenities{
+            grid-column-start: 4;
+            grid-column-end: 5;
+        }
+         .Loc{
+            grid-column-start: 5;
+            grid-column-end: 6;
+        }
+         .about{
+            grid-column-start: 6;
+            grid-column-end: 7;
+        }
+
+
+        .footer{
+            grid-column-start: 1;
+            grid-column-end: 7;
+        }
+
+        .banner, .menu, .sidebar1, .rent, .amenities, .Loc, .about, .footer{
+            background-color: rgba(44, 142, 37, 0.812);
+            margin: 5px;
+            padding: 10px;
+        }
+        ul{
+            margin-left: 15px;
+        }
+  @media (min-width: 600px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+            }
+             .banner{
+                grid-column: 1/7;
+            }
+            .sidebar1{
+                grid-column: 1/7;
+            }
+            .rooms{
+                grid-column: 1/7;
+                height: 70vh;
+            }
+            .rent{
+                grid-column: 1/7;
+            }
+            .amenities{
+                grid-column: 1/7;
+            }
+            .Loc{
+                grid-column: 1/7;
+            }
+            .about{
+                grid-column: 1/7;
+            }
+            .footer{
+                grid-column: 1/7;
+            }
+        }
+
+       
+        @media (min-width: 768px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+            }
+            .banner{
+                grid-column: 1/7;
+            }
+            .sidebar1{
+                grid-column: 1/2;
+            }
+            .rooms{
+                grid-column: 2/3;
+                height: 70vh;
+            }
+            .rent{
+                grid-column: 3/5;
+            }
+            .amenities{
+                grid-column: 5/7;
+            }
+            .Loc{
+                grid-column: 1/7;
+            }
+            .about{
+                grid-column: 1/7;
+            }
+            .footer{
+                grid-column: 1/7;
+            }
+        }
+
+        
+        @media (min-width: 992px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+            }
+            .banner{
+                grid-column: 1/7;
+            }
+            .sidebar1{
+                grid-column: 1/2;
+            }
+            .rooms{
+                grid-column: 2/3;
+            }
+            .rent{
+                grid-column: 3/4;
+            }
+
+            .amenities{
+                grid-column: 4/5;
+            }
+            .Loc{
+                grid-column: 5/6;
+            }
+            .about{
+                grid-column: 6/7;
+            }
+            .footer{
+                grid-column: 1/7;
+            }
+        }
